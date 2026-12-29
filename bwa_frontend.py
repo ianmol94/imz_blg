@@ -179,7 +179,7 @@ def extract_title_from_md(md: str, fallback: str) -> str:
 # Page Config & Styling
 # -----------------------------
 st.set_page_config(
-    page_title="ImzblgAI",
+    page_title="AI Blog Writer",
     page_icon="✍️",
     layout="wide",
     initial_sidebar_state="collapsed",
